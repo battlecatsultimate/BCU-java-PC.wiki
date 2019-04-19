@@ -2,4 +2,17 @@ Welcome to the BCU wiki!
 
 It's a fan-made Battle Cats emulator.
 Implemented functions:
-- custom animations, enemies, units, castles, backgrounds, stages
+- custom animations, enemies, units, castles, backgrounds, stages, and music
+- play other people's creation
+- custom multihit: each multihit can have its own abilities and LD ranges
+- custom LD: LD range, walking range, to base stopping distance can all be custom
+- new abilities:
+  - KB and crit with editable stat
+  - seal: the ability that disables all abilities except metal, burrow, revive, suicide, and target. This also disables other immunities.
+  - stop time: stop time like DIO does
+  - moving attack: a moving attack box like wave, with custom configurations
+  - summon: summon poens or even itself, can choose summon effect, has many configurations
+  - theme: change backgrounds and clear everything on the ground
+  - immunity to all abilities above
+- random attack: choose one attack from a list randomly
+- random enemy: a random system that can be used in stages and summon
