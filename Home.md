@@ -20,3 +20,10 @@ Implemented functions:
 - random enemy: a random system that can be used in stages and summon
 - upper limit for specific group of enemies in a stage
 - restrictions on unit usage and level
+- create / edit / copy animations
+  - interactive imgcut editor
+  - sprite color change
+  - tree structure display for mamodel editor
+  - display / deploy icon maker
+  - aniamtion revert
+  - animation speed up / slow down
